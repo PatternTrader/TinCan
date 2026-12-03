@@ -51,6 +51,9 @@
     height: 56px;
   }
 
+  .nav-left { display: flex; align-items: center; gap: 18px; }
+  .nav-date { font-weight: 700; font-size: 14px; color: var(--brown); white-space: nowrap; }
+
   .nav-logo {
     display: flex;
     align-items: center;
@@ -691,10 +694,13 @@
 <body>
 
 <nav>
+  <div class="nav-left">
+  <b class="nav-date">March 16, 2026</b>
   <a class="nav-logo" href="#">
     <div class="nav-logo-mark">📞</div>
     <span class="nav-logo-text">Kids House Phone</span>
   </a>
+  </div>
   <ul class="nav-links">
     <li><a href="#why">Why</a></li>
     <li><a href="#cost">Cost</a></li>
